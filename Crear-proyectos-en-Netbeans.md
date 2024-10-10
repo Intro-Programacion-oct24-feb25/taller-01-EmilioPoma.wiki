@@ -21,6 +21,13 @@ Con el proyecto ya creado, se inicia con la elaboración del código:
 Insertar la siguiente linea de código: "System.out.println("Hola Mundo");"
 ![image](https://github.com/user-attachments/assets/6dddca4d-d391-467f-ba31-18e574505ae6)
 ## 7. Septimo:
+Seleccionar la opción "Run file" para ejecutar el archivo:
+![image](https://github.com/user-attachments/assets/41507f83-f716-43f1-a8be-d34c6990f677)
+## 8. Octavo:
+Comprobar que el código funcione correctamente:
+![image](https://github.com/user-attachments/assets/2e9847b8-07a0-459b-b70b-82419a8e3309)
+ 
+
 
 
 
