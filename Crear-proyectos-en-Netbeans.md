@@ -14,6 +14,13 @@ En la ventana emergente seleccionar una de las carpetas emergentes (en este caso
 ## 4. Cuarto:
 Hacer click en "next" y en la ventana emergente escribir el nombre para el proyecto, (si así lo desea también puede modificar la carpeta y dirección del archivo); hacer click en "finish":
 ![image](https://github.com/user-attachments/assets/e2540a42-1e7e-4bef-9e7f-c74b7edc1d77)
+## 5. Quinto:
+Con el proyecto ya creado, se inicia con la elaboración del código: 
+![image](https://github.com/user-attachments/assets/c2d023ee-edfd-400c-bfc1-06aec3f26962)
+## 6. Sexto:
+Insertar la siguiente linea de código: "System.out.println("Hola Mundo");"
+![image](https://github.com/user-attachments/assets/6dddca4d-d391-467f-ba31-18e574505ae6)
+## 7. Septimo:
 
 
 
