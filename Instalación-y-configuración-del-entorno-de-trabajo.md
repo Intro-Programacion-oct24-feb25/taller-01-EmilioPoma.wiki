@@ -6,16 +6,41 @@ Entrar en el link adjunto: "https://www.oracle.com/java/technologies/downloads/#
 ### 2. Segundo:
 Dirigirnos a la parte inferior para seleccionar nuestro sistema operativo, luego seleccionamos la opción "x64 Installer":
 ![image](https://github.com/user-attachments/assets/12c16222-dc22-4d2b-9a16-c8d55d1a52ea)
-
 ### 3. Tercero:
+Una vez descargado el archivo le daremos permiso para que la aplicación haga cambios en nuestro dispositivo, seguidamente se abrirá la siguiente ventana:
+![Captura de pantalla (1)](https://github.com/user-attachments/assets/f794a421-c373-48e9-a61e-1183fcf2e1d7) 
 ### 4. Cuarto:
-1. Primero: 
+Una vez abierta, daremos clic en el botón “next”, lo que nos llevara a una nueva ventana para elegir la carpeta donde se instalara la aplicación:
+![Captura de pantalla 2024-10-11 165744](https://github.com/user-attachments/assets/bf17b7cc-62d9-487d-9601-8a40d97bae8d)
+### 5. Quinto:
+Le daremos clic en “next” para iniciar la instalación, habiendo terminado el proceso podremos elegir ver tutoriales (con la opción “next steps”) o acabar por completo la instalación (con el botón “close”): 
+![Captura de pantalla 2024-10-11 165833](https://github.com/user-attachments/assets/a3762dad-64d0-4580-a1e9-606d111dae40)
+## NetBeans:
+### 1. Primero: 
 Utilizar el siguiente link: "https://www.apache.org/dyn/closer.cgi/netbeans/netbeans/12.5/Apache-NetBeans-12.5-bin-windows-x64.exe". Al ingresar se abrirá la siguiente pagina, para continuar hacer clic en el primer link:
 ![image](https://github.com/user-attachments/assets/883f061b-eb99-4b1a-bc26-1471a9ca346d)
-2. Segundo:
+### 2. Segundo:
 Al hacer clic en el enlace se empezara a descargar un archivo .exe:
 ![image](https://github.com/user-attachments/assets/d5f43480-b551-4757-b0c1-c2e744743311)
-3. Tercero:
+### 3. Tercero:
+Ejecutamos el archivo, le otorgamos los permisos y se desplegara la siguiente ventana, donde presionarme la opcion “next”:
+![Captura de pantalla 2024-10-11 170522](https://github.com/user-attachments/assets/ba20a752-4aa0-4a29-930d-40026ba88600)
+### 4. Cuarto:
+En la siguiente ventana, aceptaremos los Términos y Condiciones, y daremos clic en “next”:
+![Captura de pantalla 2024-10-11 170625](https://github.com/user-attachments/assets/89903d8b-18d7-485e-b258-188a8386d66e)
+### 5. Quinto:
+En la ventana emergente tendremos que elegir la ubicación para la instalacion de NetBeans, junto a la ubicación del JDK (Java developer kit), haremos clic en “next”:
+![Captura de pantalla 2024-10-11 170640](https://github.com/user-attachments/assets/e8253afb-199d-4386-ba0b-ca5b0a2912d6)
+### 6. Sexto:
+Aparecerá una nueva ventana en la que daremos clic en “Install”:
+![Captura de pantalla 2024-10-11 170907](https://github.com/user-attachments/assets/4e65a9b8-fcaf-4bf1-8e6a-00abea4eb918)
+### 7. Séptimo:
+Nos aparecerá una ultima ventana donde daremos clic en el botón “Finish”, culminando con todo el proceso:
+![Captura de pantalla 2024-10-11 171109](https://github.com/user-attachments/assets/954682f0-5a0a-4aa7-9459-b6a1e6162b26)
+
+
+
+
 
 
 # Python/Sublimetext:
