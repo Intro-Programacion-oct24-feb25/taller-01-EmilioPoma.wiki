@@ -31,7 +31,7 @@ Al hacer clic en el enlace se empezara a descargar un archivo .exe:
 
 ![image](https://github.com/user-attachments/assets/d5f43480-b551-4757-b0c1-c2e744743311)
 ### 3. Tercero:
-Ejecutamos el archivo, le otorgamos los permisos y se desplegara la siguiente ventana, donde presionarme la opcion “next”:
+Ejecutamos el archivo, le otorgamos los permisos y se desplegara la siguiente ventana, donde presionarme la opción “next”:
 
 ![Captura de pantalla 2024-10-11 170522](https://github.com/user-attachments/assets/ba20a752-4aa0-4a29-930d-40026ba88600)
 ### 4. Cuarto:
@@ -39,7 +39,7 @@ En la siguiente ventana, aceptaremos los Términos y Condiciones, y daremos clic
 
 ![Captura de pantalla 2024-10-11 170625](https://github.com/user-attachments/assets/89903d8b-18d7-485e-b258-188a8386d66e)
 ### 5. Quinto:
-En la ventana emergente tendremos que elegir la ubicación para la instalacion de NetBeans, junto a la ubicación del JDK (Java developer kit), haremos clic en “next”:
+En la ventana emergente tendremos que elegir la ubicación para la instalación de NetBeans, junto a la ubicación del JDK (Java developer kit), haremos clic en “next”:
 
 ![Captura de pantalla 2024-10-11 170640](https://github.com/user-attachments/assets/e8253afb-199d-4386-ba0b-ca5b0a2912d6)
 ### 6. Sexto:
@@ -66,13 +66,30 @@ Se abrirá la siguiente pagina en la que nos dirigiremos a la parte inferior y e
 
 ![image](https://github.com/user-attachments/assets/a1083ac4-ff47-43bc-95ac-3a088e191789)
 ### 4. Cuarto:
-Al ejecutar el archivo se abrirá la siguiente ventana; habilitaremos la opcion de "Add Pyton 3.10 to PATH" los tendremos dos opciones a elegir, para iniciar con la instalación se erigirá la opción "Install now":
+Al ejecutar el archivo se abrirá la siguiente ventana; habilitaremos la opción de "Add Pyton 3.10 to PATH" los tendremos dos opciones a elegir, para iniciar con la instalación se erigirá la opción "Install now":
 
 ![image](https://github.com/user-attachments/assets/825e55ff-8113-4b3b-adb0-d8bc0ad60ba7)
 ### 5. Quinto:
-Habiendo otorgado los permisos, procedera con el proceso de instalacion, habiendo culminado aparecera la siguiente ventana, para terminar seleccionamos la opción "close":
+Habiendo otorgado los permisos, procederá con el proceso de instalación, habiendo culminado aparecerá la siguiente ventana, para terminar seleccionamos la opción "close":
 
 ![image](https://github.com/user-attachments/assets/3bbb8133-84df-4087-bdde-2da5f569e474)
+
+## SublimeText:
+### 1. Primero:
+Usar el siguiente link: "https://www.sublimetext.com/", el cual nos dirigirá a la siguiente pagina y haremos clic en el botón "Download for Windows" y se descargara un archivo .exe: 
+![image](https://github.com/user-attachments/assets/d9de6d2e-9103-44b6-833a-f41daddab62a)
+
+### 2. Segundo:
+Ejecutaremos el archivo y emergerá la siguiente ventana en la que escogeremos donde queremos que se instale el programa:
+![image](https://github.com/user-attachments/assets/a6964d01-138b-42f4-8500-caf5f8726e65)
+
+### 3. Tercero:
+En la próxima ventana tendremos que presionar el botón "Install", para iniciar con el proceso:
+![image](https://github.com/user-attachments/assets/8a46bfda-0481-4833-b467-111bf5efeef2)
+
+### 4. Cuarto:
+Para finalizar se abrirá la siguiente ventana en la que le daremos clic en "Finish", culminando con el proceso:
+![image](https://github.com/user-attachments/assets/554b3e11-60b5-4c21-ad12-c2d25f9dcf78)
 
 
 
