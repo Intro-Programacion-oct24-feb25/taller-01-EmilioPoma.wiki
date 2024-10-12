@@ -58,7 +58,7 @@ Hacer clic en el siguiente link "https://www.python.org/downloads/":
 
 ![image](https://github.com/user-attachments/assets/96b2a823-9d71-4fe8-8251-761aa0177308)
 ### 2. Segundo:
-Dirigirnos a la parte inferior para elegir la versión deseada (en este caso elegiremos la 3.9.10):
+Dirigirnos a la parte inferior para elegir la versión deseada (en este caso elegiremos la 3.10.0):
 
 ![image](https://github.com/user-attachments/assets/15c1707e-a300-41ab-9a02-c33bd5ea33ca)
 ### 3. Tercero:
@@ -66,6 +66,16 @@ Se abrirá la siguiente pagina en la que nos dirigiremos a la parte inferior y e
 
 ![image](https://github.com/user-attachments/assets/a1083ac4-ff47-43bc-95ac-3a088e191789)
 ### 4. Cuarto:
+Al ejecutar el archivo se abrirá la siguiente ventana; habilitaremos la opcion de "Add Pyton 3.10 to PATH" los tendremos dos opciones a elegir, para iniciar con la instalación se erigirá la opción "Install now":
+
+![image](https://github.com/user-attachments/assets/825e55ff-8113-4b3b-adb0-d8bc0ad60ba7)
+### 5. Quinto:
+Habiendo otorgado los permisos, procedera con el proceso de instalacion, habiendo culminado aparecera la siguiente ventana, para terminar seleccionamos la opción "close":
+
+![image](https://github.com/user-attachments/assets/3bbb8133-84df-4087-bdde-2da5f569e474)
+
+
+
 
 
 
